@@ -47,5 +47,6 @@ Note
 License
 script is free to use from mee inherets any tos from openai - you gotta pay for your own tokens. only works with latest gpt 3.5-turbo and gpt 4 models. 
 
+---
 
-
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
